@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\PRADEEP\\Downloads\\Dynamic-File-Compression-Utility\\Dynamic-File-Compression-Utility\\samples\\sample.txt",
+  "output": "C:\\Users\\PRADEEP\\Downloads\\Dynamic-File-Compression-Utility\\Dynamic-File-Compression-Utility\\samples\\sample.txt.zst",
+  "codec": "zstd",
+  "level": 8,
+  "chunk": 1048576,
+  "dict_id": null,
+  "sha256": "558fc1811d9f9218c3f423488b51471686d10db12bec604dd0718c7367a12d22",
+  "orig_bytes": 50001,
+  "out_bytes": 70
+}
