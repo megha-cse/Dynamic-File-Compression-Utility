@@ -1,9 +1,22 @@
-@'
+
+# Python
 venv/
 __pycache__/
 .pytest_cache/
 *.pyc
 *.pyo
+
+# Environment
 .env
+
+# Logs
+logs/
+*.log
+
+# Generated compression test files
+samples/test_*
+samples/final_*
+samples/*_restored.*
+
+# Backup archive
 project_backup.tar.zst
-'@ | Set-Content .gitignore
