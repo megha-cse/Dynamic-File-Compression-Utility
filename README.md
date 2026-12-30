@@ -175,3 +175,8 @@ Dynamic-File-Compression-Utility/
 ## License
 
 Add an appropriate open-source license before distributing the project.
+## Benchmark Results
+
+The following benchmark compares Fast, Balanced, Maximum, and Auto compression modes.
+
+![DFC Benchmark Results](screenshots/DFC.png)
